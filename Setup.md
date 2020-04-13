@@ -5,7 +5,7 @@ You should also decide on the currency in which you wish Steam to return the pri
 
 [View currencies used by the Steam Community Market](https://github.com/SnaBe/node-steam-market-fetcher/wiki/Currencies). 
 
-[View data formats accepted by the Steam Community API](https://github.com/SnaBe/node-steam-market-fetcher/wiki/Data-formats)
+[View data formats accepted by the Steam Community API](https://github.com/SnaBe/node-steam-market-fetcher/wiki/Data-formats).
 
 # Initialization
 With the module and its dependencies installed and imported, you can initialize your first steam-market-fetcher instance. I've called mine Fetcher, this is how you'll refer to that specific instance.
@@ -17,7 +17,7 @@ const Fetcher = new SteamMarketFetcher({
 });
 ```
 
-You should now have an app.js file that looks something like this. I've chosen the EURO as my currency and I wish to have my price data returned in the JSON format. There are more constructor options you can add to your steam-market-fetcher instance. The options above are not required, but optional, as they have default values if no options are supplied for the constructor. 
+You should now have an app.js file that looks something like this. I've chosen the Euro as my currency and I wish to have my price data returned in the JSON format. There are more constructor options you can add to your steam-market-fetcher instance. The options above are not required, but optional, as they have default values if no options are supplied for the constructor. 
 
 ```js
 const SteamMarketFetcher = require('steam-market-fetcher');
