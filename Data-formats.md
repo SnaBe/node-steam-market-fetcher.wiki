@@ -4,4 +4,4 @@ The format can be any of:
 * xml - Output is returned as an XML document
 * vdf - Output is returned as a VDF file.
 
-If you do not specify a format, your results will be returned in the JSON format.
+If you do not specify a format in the constructor, your price data will be returned in the JSON format.
