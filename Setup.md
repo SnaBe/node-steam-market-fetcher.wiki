@@ -19,3 +19,13 @@ const Fetcher = new SteamMarketFetcher({
 
 You should now have an app.js file that looks something like this. I've chosen the EURO as my currency and I wish to have my price data returned in the JSON format. There are more constructor options you can add to your steam-market-fetcher instance. The options above are not required, but optional, as they have default values if no options are supplied for the constructor. 
 
+```js
+const SteamMarketFetcher = require('steam-market-fetcher');
+
+const Fetcher = new SteamMarketFetcher({
+    currency: 'EUR', 
+    format: 'json' 
+});
+```
+
+If your app.js looks like above and your steam-market-fetcher instance contains valid constructor options, you've correctly set up the core part of the module. You're now ready to try out some of the [methods](https://github.com/SnaBe/node-steam-market-fetcher/wiki/Methods).
