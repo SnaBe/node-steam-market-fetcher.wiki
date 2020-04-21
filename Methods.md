@@ -1,5 +1,3 @@
-# Methods
-
 ### constructor (options)
 * options - All options are optional and are not required for creating new steam-market-fetcher instances. 
   * currency - Any valid currency used by the Steam Community Market (Defaults to USD).
