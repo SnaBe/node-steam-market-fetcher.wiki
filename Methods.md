@@ -1,4 +1,28 @@
-# Information
+# Methods
 
-# Methods 
+### constructor (options)
+* options - All options are optional and are not required for creating new steam-market-fetcher instances. 
+  * currency - Any valid currency used by the Steam Community Market (Defaults to USD).
+  * format - Any valid data format accepted by the Steam Community API (Defaults to JSON).
+
+Constructs a new ``steam-market-fetcher`` instance.
+
+### getItemPrice (market_hash_name, appid)
+* market_hash_name - The item's universal market name.
+* appid - The ID of the app which owns the item.
+
+Gets the Steam Community Market price from the listing matching the ``market_hash_name`` and ``appid``. 
+
+### getItemImage (market_hash_name, appid, px)
+* market_hash_name - The item's universal market name.
+* appid - The ID of the app which owns the item.
+* px - Optional parameter for a desired image size (Defaults to 360x360 pixels).
+
+Retrieves a Steam CDN Image URL from the first market listing matching the ``market_hash_name`` and ``appid``.
+
+### getMarketListings (appid, start)
+* appid - The ID of the app which owns the items.
+* start - The market listing from which to start the request, an optional parameter that defaults to 0 (The first item listed on the market for that app).
+
+Gets the current Steam Community Market listings for the game matching ``appid``.
 
