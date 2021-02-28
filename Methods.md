@@ -21,9 +21,11 @@ Retrieves a Steam CDN Image URL from the first market listing matching the `mark
 ### getItemPriceHistory(market_hash_name, appid, cookie)
 * market_hash_name - The item's universal market name.
 * appid - The ID of the app which owns the item.
-* A `steamLoginSecure` cookie obtained from Steamcommunity.com. This parameter is required as you must be logged into Steam to perform the request.
+* A `steamLoginSecure` cookie obtained from Steamcommunity.com. This parameter is required as you must be logged into Steam to perform the request. 
 
 Gets the Steam Community Market price from the listing matching the `market_hash_name` and `appid`. 
+
+[Obtaining your steamLoginSecure cookie from the Chrome browser.](https://github.com/SnaBe/node-steam-market-fetcher/wiki/Obtaining-your-steamLoginSecure-cookie-from-the-Chrome-browser.)
 
 ### getMarketListings (appid, start)
 * appid - The ID of the app which owns the items.
