@@ -10,4 +10,4 @@ You have now found your `steamLoginSecure` cookie, just copy and paste it where 
 
 **Important notes!**
 * Don't share any of the cookie details with anyone, regardless of who they claim to be.
-* Your `steamLoginSecure` will most likely expiry each time you close your current browser instance. 
+* Your `steamLoginSecure` will most likely expire each time you close your current browser instance. 
