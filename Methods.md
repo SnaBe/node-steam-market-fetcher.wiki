@@ -2,6 +2,7 @@
 * options - All options are optional and are not required for creating new steam-market-fetcher instances. 
   * currency - Any valid currency used by the Steam Community Market (Defaults to USD).
   * format - Any valid data format accepted by the Steam Community API (Defaults to JSON).
+  * CDN - Your Steam account's own CDN for CS:GO items and their image URLs.
 
 Constructs a new `steam-market-fetcher` instance.
 
