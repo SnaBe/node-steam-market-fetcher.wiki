@@ -55,7 +55,7 @@ Retrieves a Steam CDN Image URL from the first market listing matching the `mark
 
 Gets the Steam Community Market price from the listing matching the `market_hash_name` and `appid`. 
 
-[Obtaining your steamLoginSecure cookie from the Chrome browser.](https://github.com/SnaBe/node-steam-market-fetcher/wiki/Obtaining-your-steamLoginSecure-cookie-from-the-Chrome-browser.)
+[Guide - Obtaining your steamLoginSecure cookie from the Chrome browser.](https://github.com/SnaBe/node-steam-market-fetcher/wiki/Obtaining-your-steamLoginSecure-cookie-from-the-Chrome-browser.)
 
 ### getMarketListings ({ query, descriptions, appid, start, callback })
 * query - The query value narrows down the search, an optional parameter that defaults to an empty state.
