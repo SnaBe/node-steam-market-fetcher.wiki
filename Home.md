@@ -59,7 +59,6 @@ Retrieves a Steam CDN Image URL from the first market listing matching the `mark
   * `error` - An `Error` object on failure, or `null` on success.
   * `response` - The response object.
 
-
 Gets the Steam Community Market price from the listing matching the `market_hash_name` and `appid`. 
 
 [Guide - Obtaining your steamLoginSecure cookie from the Chrome browser.](https://github.com/SnaBe/node-steam-market-fetcher/wiki/Obtaining-your-steamLoginSecure-cookie-from-the-Chrome-browser.)
