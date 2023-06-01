@@ -78,7 +78,7 @@ Get the current Steam Community Market listings for any given Steam app.
   * `error` - An `Error` object on failure, or `null` on success.
   * `response` - The response object.
 
-Returns a [GetMarketListingsResponse](https://github.com/SnaBe/node-steam-market-fetcher/blob/master/index.d.ts#L83) with an array of market listings matching the `query` and `appid` arguments.
+Returns a [GetMarketListingsResponse](https://github.com/SnaBe/node-steam-market-fetcher/blob/master/index.d.ts#L83) with an object of market listings matching the `query` and `appid` arguments.
 
 ## Examples
 For now, there are some examples available in the [test](https://github.com/SnaBe/node-steam-market-fetcher/blob/master/test/test.js) directory. 
