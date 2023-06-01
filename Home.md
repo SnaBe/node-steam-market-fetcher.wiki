@@ -81,7 +81,7 @@ Get the current Steam Community Market listings for any given Steam app.
 Returns a [GetMarketListingsResponse](https://github.com/SnaBe/node-steam-market-fetcher/blob/master/index.d.ts#L83) with an array of market listings matching the `query` and `appid` arguments.
 
 ## Examples
-For now, some examples are available in the [test](https://github.com/SnaBe/node-steam-market-fetcher/blob/master/test/test.js) directory. 
+For now, there are some examples available in the [test](https://github.com/SnaBe/node-steam-market-fetcher/blob/master/test/test.js) directory. 
 
 ## Support 
 Feel free to create an issue if you need to report any bugs or have a suggestion for a new feature.
