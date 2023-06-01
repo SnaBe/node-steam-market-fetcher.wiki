@@ -1,5 +1,5 @@
 ## Currencies
-The currency option can be any of:
+The currency option can be any of the following:
 ```js
 const currencies = {
     'USD': 'United States Dollar',
@@ -47,7 +47,7 @@ const currencies = {
 If you do not specify a currency in the constructor, your prices will be returned in `USD` (United States Dollar).
 
 ## Data formats
-The data format can be any of:
+The data format can be any of the following:
 
 * `json` - The output will be returned in the JSON format
 * `xml` - Output is returned as an XML document
