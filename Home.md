@@ -41,7 +41,7 @@ Get the market price from the first listing that matches the `market_hash_name` 
   * `error` - An `Error` object on failure, or `null` on success.
   * `response` - The response object.
 
-Returns a [GetItemPriceResponse](https://github.com/SnaBe/node-steam-market-fetcher/blob/master/index.d.ts#L18) object with price data that matches the `market_hash_name` and `appid` arguments.
+Returns a [GetItemPriceResponse](https://github.com/SnaBe/node-steam-market-fetcher/blob/master/index.d.ts#L18) object with price data that match the `market_hash_name` and `appid` arguments.
 
 ### getItemImage ({ market_hash_name, appid, size, callback })
 Retrieves an image URL from the first market listing that matches the `market_hash_name` and `appid` arguments.
@@ -78,7 +78,61 @@ Get the current Steam Community Market listings for any given Steam app.
   * `error` - An `Error` object on failure, or `null` on success.
   * `response` - The response object.
 
-Returns a [GetMarketListingsResponse](https://github.com/SnaBe/node-steam-market-fetcher/blob/master/index.d.ts#L83) with an object of market listings matching the `query` and `appid` arguments.
+Returns a [GetMarketListingsResponse](https://github.com/SnaBe/node-steam-market-fetcher/blob/master/index.d.ts#L83) with an object of market listings that match the `query` and `appid` arguments.
+
+### getItemActivity ({ item_nameid, callback })
+Get a list of Steam Community Market order activities for a specific item.
+* `item_nameid` - The `nameid` of the item.
+* `callback` - Optional, called when a response is available. If omitted, the function returns a promise.
+  * `error` - An `Error` object on failure, or `null` on success.
+  * `response` - The response object.
+
+Returns a [GetItemActivityResponse](https://github.com/SnaBe/node-steam-market-fetcher/blob/master/index.d.ts#L110) with an array of order activities that match the `item_nameid` argument.
+
+### getItemHistogram ({ item_nameid, callback })
+Get a Steam Community Market order histogram for a specific item.
+* `item_nameid` - The `nameid` of the item.
+* `callback` - Optional, called when a response is available. If omitted, the function returns a promise.
+  * `error` - An `Error` object on failure, or `null` on success.
+  * `response` - The response object.
+
+Returns a [GetItemHistogramResponse](https://github.com/SnaBe/node-steam-market-fetcher/blob/master/index.d.ts#L132) with a histogram object for buy and sell orders that match the `item_nameid` argument.
+
+### getMyHistory ({ cookie, callback })
+Get your own Steam Community Market history.
+* `cookie` - A steamLoginSecure `cookie` obtained from Steamcommunity.com. This parameter is required as you must be logged into Steam to perform the request.
+* `callback` - Optional, called when a response is available. If omitted, the function returns a promise.
+  * `error` - An `Error` object on failure, or `null` on success.
+  * `response` - The response object.
+
+Returns a [GetMyHistoryResponse](https://github.com/SnaBe/node-steam-market-fetcher/blob/master/index.d.ts#L276) object with an object that contains your Steam Community Market history.
+
+### getMyListings ({ cookie, callback })
+Get your own Steam Community Market listings.
+* `cookie` - A steamLoginSecure `cookie` obtained from Steamcommunity.com. This parameter is required as you must be logged into Steam to perform the request.
+* `callback` - Optional, called when a response is available. If omitted, the function returns a promise.
+  * `error` - An `Error` object on failure, or `null` on success.
+  * `response` - The response object.
+
+Returns a [GetMyListingsResponse](https://github.com/SnaBe/node-steam-market-fetcher/blob/master/index.d.ts#L319) object with an object that contains your Steam Community Market listings.
+
+### getPopularListings ({ start, count, callback })
+Get the most popular Steam Community Market listings.
+* `start` - The market listing from which to start the request, an optional parameter that defaults to 0 (the first popular item listed on the market).
+* `count` - The maximum number of items to be returned by the request, an optional parameter that defaults to 100.
+* `callback` - Optional, called when a response is available. If omitted, the function returns a promise.
+  * `error` - An `Error` object on failure, or `null` on success.
+  * `response` - The response object.
+
+Returns a [GetPopularListingsResponse](https://github.com/SnaBe/node-steam-market-fetcher/blob/master/index.d.ts#L345) object with an object that contains the most popular Steam Community Market listings.
+
+### getRecentListings ({ callback })
+Get the most recent Steam Community Market listings.
+* `callback` - Optional, called when a response is available. If omitted, the function returns a promise.
+  * `error` - An `Error` object on failure, or `null` on success.
+  * `response` - The response object.
+
+Returns a [GetRecentListingsResponse](https://github.com/SnaBe/node-steam-market-fetcher/blob/master/index.d.ts#L387) object with an object that contains the most recent Steam Community Market listings.
 
 ## Examples
 For now, there are some examples available in the [test](https://github.com/SnaBe/node-steam-market-fetcher/blob/master/test/test.js) directory. 
